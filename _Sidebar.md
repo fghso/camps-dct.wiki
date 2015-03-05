@@ -1,0 +1,7 @@
+* [Home](https://github.com/fghso/camps-crawler/wiki)
+* [Quick Demo](https://github.com/fghso/camps-crawler/wiki/Quick-demo)
+* [Quick Setup](https://github.com/fghso/camps-crawler/wiki/Quick-setup)
+* [Architecture Overview](https://github.com/fghso/camps-crawler/wiki/Architecture-overview)
+* [Configuration Options](https://github.com/fghso/camps-crawler/wiki/Configuration-options)
+* [Management](https://github.com/fghso/camps-crawler/wiki/Management)
+* [Customizations](https://github.com/fghso/camps-crawler/wiki/Customizations)
