@@ -1,4 +1,4 @@
-To see the crawler in action, open a terminal window an go into the /demo directory. Then, type the following command:
+To see the tool in action, open a terminal window an go into the /demo directory. Then, type the following command:
 
 `python ../server.py config.demo.xml`
 
