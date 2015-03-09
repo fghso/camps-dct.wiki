@@ -2,7 +2,7 @@ All server and client configurations are made in a XML configuration file. Loggi
 
 ###General
 
-The example bellow shows a complete configuration file, with all options available. For each option, it also shows its value type, wether the option is required or not and what is the default value. Boolean options accepts the following values for True: true, t, yes, y, on, 1; and the following values for False: false, f, no, n, off, 0. In both cases, the values are not case sensitive.
+The example bellow shows a complete configuration file, with all available options. For each option, it also shows its value type, wether the option is required or not and what is the default value. Boolean options accepts the following values for True: true, t, yes, y, on, 1; and the following values for False: false, f, no, n, off, 0. In both cases, the values are case insensitive.
 
 ```xml
 <?xml version="1.0" encoding="ISO8859-1" ?>
