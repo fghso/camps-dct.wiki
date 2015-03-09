@@ -94,14 +94,14 @@ General options explanations follows:
         * `handler`
             * `class`: name of the class of the persistence handler to be used.
             * `echo`: local output configuration. Options explanations are the same as in the global section.
-            * Other [persistence handler options](https://github.com/fghso/camps-crawler/wiki/Persistence-Handlers-Options).
+            * Other [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations).
     * `filtering`: more than one filter can be specified here. In the case of sequential filters, they are executed in the same order that they appear here.
         * `filter`
             * `class`: name of the class of the persistence handler to be used.
             * `name`: filter name. If no name is given, the filter is named after its class name.
             * `parallel`: define if it is a sequential or parallel filter. If enabled, a thread is started everytime the filter is executed (for both apply and callback methods).
             * `echo`: local output configuration. Options explanations are the same as in the global section.
-            * Other [filter options](https://github.com/fghso/camps-crawler/wiki/Filters-Options).
+            * Other [filter specific configurations](https://github.com/fghso/camps-dct/wiki/Filters-Configurations).
     * `echo`: local output configuration. Options explanations are the same as in the global section.
 
 3. `client`
