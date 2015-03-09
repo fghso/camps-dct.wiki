@@ -3,5 +3,7 @@
 * [Quick Setup](https://github.com/fghso/camps-crawler/wiki/Quick-Setup)
 * [Architecture Overview](https://github.com/fghso/camps-crawler/wiki/Architecture-Overview)
 * [Configuration Options](https://github.com/fghso/camps-crawler/wiki/Configuration-Options)
+    * [Persistence Handlers Options](https://github.com/fghso/camps-crawler/wiki/Persistence-Handlers-Options)
+    * [Filters Options](https://github.com/fghso/camps-crawler/wiki/Filters-Options)
 * [Management](https://github.com/fghso/camps-crawler/wiki/Management)
 * [Customizations](https://github.com/fghso/camps-crawler/wiki/Customizations)
