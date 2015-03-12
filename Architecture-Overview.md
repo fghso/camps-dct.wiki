@@ -10,15 +10,15 @@ Finally, at the bottom level is the persistence layer (`persistence.py`), whose 
 
 To give an idea on how these things go togheter, one request round of the program is described bellow:
 
-1. Server starts
-2. Client starts
-3. Server receives client request for connection. It starts a new thread to handle requests for this new client
-4. Client requests a new resource ID to crawl
-5. Server talks with persistence layer to obtain a resouce ID not yet crawled
-6. Having a resource ID to send, server first applies pre-processing filters (if there are any filters to apply)
-7. Server sends the resource ID and filters results to client
-8. Client calls user code to do the actual crawling of the resource
-9. Client sends the results of the crawling process to server
-10. Server calls back post-processing filters (if there are any filters to call back)
-11. Server talks with persistence layer to save the status of the crawling process for that resource
-12. Back to step 4
+    1. Server starts
+    2. Client starts
+    3. Server receives client request for connection. It starts a new thread to handle requests for this new client
+    4. Client requests a new resource ID to crawl
+    5. Server talks with persistence layer to obtain a resouce ID not yet crawled
+    6. Having a resource ID to send, server first applies pre-processing filters (if there are any filters to apply)
+    7. Server sends the resource ID and filters results to client
+    8. Client calls user code to do the actual crawling of the resource
+    9. Client sends the results of the crawling process to server
+    10. Server calls back post-processing filters (if there are any filters to call back)
+    11. Server talks with persistence layer to save the status of the crawling process for that resource
+    12. Back to step 4
