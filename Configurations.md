@@ -27,9 +27,9 @@ The example bellow shows a complete configuration file, with all available optio
                 <class>String - Required</class>
                 <echo>
                     <!--- The echo section itself is optional --->
-                    <verbose>Boolean - Optional (Default: None)</verbose>
-                    <logging>Boolean - Optional (Default: None)</logging>
-                    <loggingpath>String - Optional (Default: None)</loggingpath>
+                    <verbose>Boolean - Optional (Default: False)</verbose>
+                    <logging>Boolean - Optional (Default: True)</logging>
+                    <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
                 </echo>
                 <!--- Other handler specific configurations--->
             </handler>
@@ -42,18 +42,18 @@ The example bellow shows a complete configuration file, with all available optio
                 <parallel>Boolean - Optional (Default: False)</parallel>
                 <echo>
                     <!--- The echo section itself is optional --->
-                    <verbose>Boolean - Optional (Default: None)</verbose>
-                    <logging>Boolean - Optional (Default: None)</logging>
-                    <loggingpath>String - Optional (Default: None)</loggingpath>
+                    <verbose>Boolean - Optional (Default: False)</verbose>
+                    <logging>Boolean - Optional (Default: True)</logging>
+                    <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
                 </echo>
                 <!--- Other filter specific configurations --->
             </filter>
         </filtering>
         <echo>
             <!--- The echo section itself is optional --->
-            <verbose>Boolean - Optional (Default: None)</verbose>
-            <logging>Boolean - Optional (Default: None)</logging>
-            <loggingpath>String - Optional (Default: None)</loggingpath>
+            <verbose>Boolean - Optional (Default: False)</verbose>
+            <logging>Boolean - Optional (Default: True)</logging>
+            <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
         </echo>
     </server>
     <client>
@@ -61,16 +61,16 @@ The example bellow shows a complete configuration file, with all available optio
             <class>String - Required</class>
             <echo>
                 <!--- The echo section itself is optional --->
-                <verbose>Boolean - Optional (Default: None)</verbose>
-                <logging>Boolean - Optional (Default: None)</logging>
-                <loggingpath>String - Optional (Default: None)</loggingpath>
+                <verbose>Boolean - Optional (Default: False)</verbose>
+                <logging>Boolean - Optional (Default: True)</logging>
+                <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
             </echo>
         </crawler>
         <echo>
             <!--- The echo section itself is optional --->
-            <verbose>Boolean - Optional (Default: None)</verbose>
-            <logging>Boolean - Optional (Default: None)</logging>
-            <loggingpath>String - Optional (Default: None)</loggingpath>
+            <verbose>Boolean - Optional (Default: False)</verbose>
+            <logging>Boolean - Optional (Default: True)</logging>
+            <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
         </echo>
     </client>
 </config>
@@ -82,24 +82,23 @@ General options explanations follows:
     * `connection`
         * `address`: server's machine hostname.
         * `port`: port where server will be listening for new connections.
-    * `feedback`: enable/disable saving of new resources sent to server. When clients send new resources to server and feedback is enabled, these resources are saved in the same file where the original resources are stored and then become part of the list of resources to be crawled. So, this could be used to do a snowball crawling, for example.
+    * `feedback`: enable/disable saving of new resources sent to server. When clients send new resources to server and feedback is enabled, these resources are saved in the same location where the original resources are stored and then become part of the list of resources to be crawled. So, this could be used to do a snowball crawling, for example.
     * `echo`: global output configuration. Echo configurations placed here override any echo configurations in other sections of the configuration file. This can only be overriden by command line options.
         * `verbose`: enable/disable information messages on screen.
         * `logging`: enable/disable logging on file.
         * `loggingpath`: define the path of logging file.
     
 2. `server`
-    * `loopforever`: define if server should finish or wait when all available resources have been crawled. If disabled, the program just terminates when no available resource exists. Otherwise, the server asks the persistence handler for a new resource from time to time, waiting until one is returned. This is specially usefull in conjuction with the `feedback` option when new resources insertion rate is lower than resources crawling rate, avoiding the server to finish prematurely.
-    * `persistence`: more than one handler can be specified here but only the first will be considered, as the server just uses one persistence handler.
-        * `handler`
-            * `class`: name of the class of the persistence handler to be used.
-            * `echo`: local output configuration. Options explanations are the same as in the global section.
-            * Other [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations).
+    * `loopforever`: define if server should finish or wait when all available resources have been crawled. If disabled, the program just terminates when no available resource exists. Otherwise, the server asks the persistence handler for a new resource from time to time, waiting until one is returned. This is specially usefull in conjuction with the `feedback` option when the rate of insertion of new resources is lower than the rate of crawling of existing resources, avoiding the server to finish prematurely.
+    * `persistence`: 
+        * `class`: name of the class of the persistence handler to be used.
+        * `echo`: local output configuration. Options explanations are the same as in the global section.
+        * Other [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations).
     * `filtering`: more than one filter can be specified here. In the case of sequential filters, they are executed in the same order that they appear here.
         * `filter`
-            * `class`: name of the class of the persistence handler to be used.
+            * `class`: name of the class of the filter to be used.
             * `name`: filter name. If no name is given, the filter is named after its class name.
-            * `parallel`: define if it is a sequential or parallel filter. If enabled, a thread is started everytime the filter is executed (for both apply and callback methods).
+            * `parallel`: define if it is a sequential or parallel filter. If enabled, a thread is started everytime the filter is executed (for both `apply` and `callback` methods).
             * `echo`: local output configuration. Options explanations are the same as in the global section.
             * Other [filter specific configurations](https://github.com/fghso/camps-dct/wiki/Filters-Configurations).
     * `echo`: local output configuration. Options explanations are the same as in the global section.
