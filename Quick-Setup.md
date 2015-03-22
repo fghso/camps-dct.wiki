@@ -1,11 +1,11 @@
-To setup the collection program you basically have to write a crawler class with an implementation of the crawl method that suits your scenario (inside file `crawler.py`) and adjust the settings inside the XML configuration file. Assuming the simplest configuration possible, the setup workflow would be as follows:
+To setup the collection program you basically have to write a crawler class with an implementation of the crawl() method (inside file `crawler.py`) that suits your scenario and adjust the settings inside the XML configuration file. Assuming the simplest configuration possible, the setup workflow would be as follows:
 
-1. Implement the crawl method inside `crawler.py`
+1. Implement the crawl() method inside `crawler.py`
 2. Create a XML configuration file, for example `config.xml`
 3. For global settings specify:
     * Hostname of the server's machine
     * Port where server will be listening for new connections
-4. For server settings specify the persistence handler to be used (as well as the handler particular options)
+4. For server settings inidcate the persistence handler to be used (as well as the [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations))
 5. For client settings specify the name of the crawler class
 6. On server's machine, run the command `python ./server.py config.xml`
 7. On each client machine, start one or more clients by running the command `python ./client.py config.xml`
@@ -13,7 +13,7 @@ To setup the collection program you basically have to write a crawler class with
 9. Wait for the collection to be finished
 10. Enjoy your new data!
 
-The final `config.xml` would be something like this:
+The final `config.xml` file would be something like this:
 
 ```xml
 <?xml version="1.0" encoding="ISO8859-1" ?>
