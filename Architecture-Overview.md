@@ -1,4 +1,4 @@
-The data collection code is built as a simple client-server program. Every resource that needs to be collected is identified in the program by an ID. For example, the resources could be web pages, which are identified by their URL, or they could be users in a social network, which are identified by their user ID code. The server is responsible for distribute resource IDs among clients and maintain the collection status of every resource. Clients are responsible for calling the code written by the user to do the actual crawling of the resources sent by the server. 
+The data collection tool was built as a simple client-server program. Every resource that needs to be collected is identified in the program by an ID. For example, the resources could be web pages, which are identified by their URL, or they could be users in a social network, which are identified by their user ID code. The server is responsible for distribute resource IDs among clients and maintain the collection status of every resource. Clients are responsible for calling the code written by the user to do the actual crawling of the resources sent by the server. 
 
 To allow customizations and extensions, the tool has a modular design, as shown in the following figure:
 
@@ -12,11 +12,11 @@ Clients are started by running the `client` executable module. This module takes
 
 Finally, at the bottom level of the architecture is the `persistence` module, containing persistence handlers. The main purpose of persistence handlers is to load and save information about the resources beign processed. The handlers in this module provides a common interface to persistence operations, freeing the server of the duty to know if the resources are beign stored in a file or in a database and how to deal with the particular details of each persistence alternative. The `persistence` module can also be used by filters (in fact, it can even be used in the `crawler` module if the user wants to).
 
-To give an idea on how these things go togheter, one request round of the program is described bellow:
+To give a better idea about how these modules work together, one request round of the program is described bellow:
 
     1. Server starts
     2. Client starts
-    3. Server receives client request for connection. It starts a new thread to handle requests for this new client
+    3. Server receives a client request for connection. It starts a new thread to handle requests for this new client
     4. Client requests a new resource ID to crawl
     5. Server talks with persistence layer to obtain a resouce ID not yet crawled
     6. Having a resource ID to send, server first applies pre-processing filters (if there are any filters to apply)
