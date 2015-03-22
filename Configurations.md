@@ -23,16 +23,14 @@ The example bellow shows a complete configuration file, with all available optio
     <server>
         <loopforever>Boolean - Optional (Default: False)</loopforever>
         <persistence>
-            <handler>
-                <class>String - Required</class>
-                <echo>
-                    <!--- The echo section itself is optional --->
-                    <verbose>Boolean - Optional (Default: False)</verbose>
-                    <logging>Boolean - Optional (Default: True)</logging>
-                    <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
-                </echo>
-                <!--- Other handler specific configurations--->
-            </handler>
+            <class>String - Required</class>
+            <echo>
+                <!--- The echo section itself is optional --->
+                <verbose>Boolean - Optional (Default: False)</verbose>
+                <logging>Boolean - Optional (Default: True)</logging>
+                <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
+            </echo>
+            <!--- Other handler specific configurations--->
         </persistence>
         <filtering>
             <!--- The filtering section itself is optional --->
