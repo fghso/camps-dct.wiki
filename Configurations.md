@@ -94,7 +94,7 @@ General options explanations follows:
         * `class`: name of the class of the persistence handler to be used.
         * `echo`: local output configuration. Options explanations are the same as in the global section.
         * Other [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations).
-    * `filtering`: more than one filter can be specified here. In the case of sequential filters, they are executed in the same order that they appear here.
+    * `filtering`: more than one filter can be specified here. In the case of sequential filters, they are executed in the same order in which they appear here.
         * `filter`
             * `class`: name of the class of the filter to be used.
             * `name`: filter name. If no name is given, the filter is named after its class name.
