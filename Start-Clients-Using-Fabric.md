@@ -1,6 +1,6 @@
-If you have [Fabric](http://www.fabfile.org/) installed, you can use it to start new clients both locally and remotely. All you have to do is to run the task `start_n_clients` (alias: `snc`), specifiyng the number of clients to start, the working directory, the path to `client.py` (relative to working directory) and the path to the XML configuration file (also relative to working directory). 
+If you have [Fabric](http://www.fabfile.org/) installed, you can use it to start new clients both locally and remotely. All you have to do is to run the task `start_n_clients` (alias `snc`), specifiyng the number of clients to start, the working directory, the path to `client.py` (relative to working directory) and the path to the XML configuration file (also relative to working directory). 
 
-In the case of local execution, you have to run the task `local_command` (alias: `lcmd`) first. In the case of remote execution, you have to specify the hosts where to run the task, what can be done either in the command line or setting hosts values inside the fabfile. 
+In the case of local execution, you have to run the task `local_command` (alias `lcmd`) first. In the case of remote execution, you have to specify the hosts where to run the task, what can be done either in the command line or setting hosts values inside the fabfile. 
 
 All `snc` parameters have a default value that can be modified inside the fabfile. Suposing you change the default values to ones corresponding to your enviroment, initializing new clients could be as simple as running 
 
