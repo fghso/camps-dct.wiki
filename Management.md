@@ -2,11 +2,11 @@ While server is running some management operations can be done through the scrip
 
 1. Remove clients
     
-    This operation can be used to disconnect clients in a safe manner or remove from the server's list clients that are already disconnected. In the first case, when a remove request is made the server waits for the client to make contact to signal it for finalization. This way, the client has a chance to complete its current work before execution interruption. It is possible to specify multiple clients at once to be removed, just giving multiple IDs (or hostnames) separated by spaces. When a hostname is given, all clients from that host are removed. It is possible to give a range of IDs of clients that have to be removed too. The range is specified in the form *minID:maxID* (e.g, 2:6 will remove clients with IDs 2 to 6, inclusive). Besides, there are also two keywords that can be used: *disconnected* and *all*. As the names implies, the first keyword removes all disconnected clients and the second keyword removes all clients. IDs, hostnames, ranges and keywords can be used togheter in the command line, separated by spaces.
+    This operation can be used to disconnect clients in a safe manner or remove already disconnected clients from the server's list. In the first case, when a remove request is made the server waits for the client to make contact to signal it for finalization. This way, the client has a chance to complete its current work before execution interruption. It is possible to specify multiple clients at once to be removed, just giving multiple IDs (or hostnames) separated by spaces. When a hostname is given, all clients from that host are removed. It is also possible to give a range of IDs of clients that have to be removed. The range is specified in the form *minID:maxID* (e.g, 2:6 will remove clients with IDs 2 to 6, inclusive). Besides, there are also two keywords that can be used: `disconnected` and `all`. As the names implies, the first keyword removes all disconnected clients and the second keyword removes all clients. IDs, hostnames, ranges and keywords can be used togheter in the command line, separated by spaces.
 <br /><br />
 2. Reset resources status
 	
-    Turn all resources in the specified status category into AVAILABLE. For safety, only resources in categories FAILED and ERROR can be reseted while there are clients connected. There must be no client connected to be possible to reset resources in categories SUCCEEDED and INPROGRESS.
+    Turn all resources with the specified status into AVAILABLE. For safety, only resources with FAILED and ERROR status can be reseted while there are clients connected. There must be no client connected to be possible to reset resources with SUCCEEDED and INPROGRESS status.
 <br /><br />
 3. Shut down server
 	
@@ -14,7 +14,7 @@ While server is running some management operations can be done through the scrip
 <br /><br />
 4. Show collection status
 
-    * Basic status (*default*): Show some basic status information about all connected clients as well as a brief information about the whole collection process. If no command line option is choosen when running the manager, this is the option that is used by default.
+    * Basic status (*default*): Show some basic status information about all connected clients as well as a brief information about the whole collection process. If no command line option is given when running the manager, this is the option that is used by default.
     * Raw status: Show all status information sent by the server without much concern about information presentation. This option is specially usefull when investigating any possible problems in the collection process.
     * Extended status: Show more complete status information about all connected clients as well as some statistics about the whole collection process (current session and global).
     
