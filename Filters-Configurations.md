@@ -7,9 +7,9 @@ The filter uses a persistence handler to actually store the resources, so [all h
     <class>SaveResourcesFilter</class>
     <name>String - Optional (Default: class name, i.e., SaveResourcesFilter)</name>
     <parallel>Boolean - Optional (Default: False)</parallel>
-    <handler>
+    <persistence>
         <class>String - Required</class>
         <!--- Other handler specific configurations--->
-    </handler>
+    </persistence>
 </filter>
 ```
