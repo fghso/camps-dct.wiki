@@ -1,4 +1,4 @@
-There are three built-in persistence handlers available to use, two related to persistence in files (`FilePersistenceHandler` and `RolloverFilePersistenceHandler`) and one related to persistence databases (`MySQLPersistenceHandler`). The configuration options for each one are given bellow.
+There are three built-in persistence handlers available to use, two related to persistence in files (`FilePersistenceHandler` and `RolloverFilePersistenceHandler`) and one related to persistence in databases (`MySQLPersistenceHandler`). The configuration options for each one are given bellow.
 
 ####FilePersistenceHandler
 
