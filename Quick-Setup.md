@@ -1,6 +1,6 @@
-To setup the collection program you basically have to write a crawler class with an implementation of the *crawl* method (inside file `crawler.py`) that suits your scenario and adjust the settings inside the XML configuration file. Assuming the simplest configuration possible, the setup workflow would be as follows:
+To setup the collection program you basically have to write a crawler class with an implementation of the `crawl` method (inside file `crawler.py`) that suits your scenario and adjust the settings inside the XML configuration file. Assuming the simplest configuration possible, the setup workflow would be as follows:
 
-1. Implement the *crawl* method inside `crawler.py`
+1. Implement the `crawl` method inside `crawler.py`
 2. Create a XML configuration file, for example `config.xml`
 3. For global settings specify:
     * Hostname of the server's machine
