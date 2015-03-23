@@ -16,6 +16,6 @@ There is one filter that comes by default in the program: [`SaveResourcesFilter`
 
 ### Persistence
 
-Persistence customization may be important if the default persistence handlers do not fit your scenario. If you need, for example, to use a not supported DBMS, you just have to create a persistence handler for it, derived from `BasePersistenceHandler` or a subclass of it.
+Persistence customization may be important if the default persistence handlers do not fit your scenario. If you need, for example, to use a not supported DBMS, you just have to create a persistence handler for it, derived from `BasePersistenceHandler` or one of its subclasses.
 
-The default persistence handlers can also be extended to support specific features. For example, [`FilePersistenceHandler`](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations#filepersistencehandler) can easily be extended to support other file types beyond JSON and CSV.
+The default persistence handlers can also be extended to support specific features. For example, [`FilePersistenceHandler`](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations#filepersistencehandler) can easily be extended to support other file types beyond CSV and JSON.
