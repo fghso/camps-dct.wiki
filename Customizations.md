@@ -12,7 +12,7 @@ See the internal documentation of the `crawler` module for implementation detail
 
 Filters are a completely optional part of the program. You can use them, for example, to implement code to do some processing for all clients, as when you want to share data among clients or maintain common state information. Each filter has methods to execute code before and after the crawling of a resource, so they can also be used to modify, validate or store information at these two moments.
 
-There is one filter that comes by default in the program: [`SaveResourcesFilter`](https://github.com/fghso/camps-dct/wiki/Filters-Configurations). It serves not only as an example of how to implement a filter, but also shows how persistence handlers can be used in other parts of the code.
+There is one filter that comes by default in the program: [`SaveResourcesFilter`](https://github.com/fghso/camps-dct/wiki/Filters-Configurations). It serves not only as an example of how a filter can be implemented, but also shows how persistence handlers can be used in other parts of the code.
 
 ### Persistence
 
