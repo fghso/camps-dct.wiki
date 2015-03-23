@@ -7,4 +7,4 @@ The program was written in Python 2.7.5 and tested under Linux and Windows. It d
 * [xmltodict](https://github.com/martinblech/xmltodict)
 * [MySQL Connector/Python](http://dev.mysql.com/downloads/connector/python/)
 
-A fabfile (`fabfile.py`) is also available to allow initialization of new clients both locally and remotely. To use it you have to install the [Fabric](http://www.fabfile.org/) library and command-line tool.
+A fabfile is also provided to allow initialization of new clients both locally and remotely. To use it you have to install the [Fabric](http://www.fabfile.org/) library and command-line tool.
