@@ -10,7 +10,7 @@ to start 5 new clients in the local machine, and running
 
     fab snc:n=5,hosts="machine1;machine2"
     
-to start 5 new clients on remote hosts machine1 and machine2. 
+to start 5 new clients on remote hosts *machine1* and *machine2*. 
 
 The `snc` task uses Python's [`subprocess`](https://docs.python.org/2/library/subprocess.html) module to start new clients locally, so it works on both Linux and Windows enviroments. The remote execution code, however, assumes that remote hosts have `bash` available and uses shell commands to start new clients. This way, it was designed (and tested) only for remote Linux boxes.
 
