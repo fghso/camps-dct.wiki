@@ -5,8 +5,8 @@ To setup the collection program you basically have to write a crawler class with
 3. For global settings specify:
     * Hostname of the server's machine
     * Port where server will be listening for new connections
-4. For server settings inidcate the persistence handler to be used (as well as the [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations))
-5. For client settings specify the name of the crawler class
+4. For server settings, inidicate the persistence handler to be used (as well as the [handler specific configurations](https://github.com/fghso/camps-dct/wiki/Persistence-Handlers-Configurations))
+5. For client settings, specify the name of the crawler class
 6. On server's machine, run the command `python ./server.py config.xml`
 7. On each client machine, start one or more clients by running the command `python ./client.py config.xml`
 8. Monitor and manage the collection process using the script `manager.py`
