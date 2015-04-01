@@ -18,7 +18,7 @@ To give a better idea about how these modules work together, one request round o
     2. Client starts
     3. Server receives a client request for connection. It starts a new thread to handle requests for this new client
     4. Client requests a new resource ID to crawl
-    5. Server talks with persistence layer to obtain a resouce ID not yet crawled
+    5. Server talks with persistence layer to obtain a resource ID not yet crawled
     6. Having a resource ID to send, server first applies pre-processing filters (if there are any filters to apply)
     7. Server sends the resource ID and filters results to client
     8. Client calls user code to do the actual crawling of the resource
