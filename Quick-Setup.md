@@ -26,9 +26,7 @@ The final `config.xml` file would be something like this:
     </global>
     <server>
         <persistence>
-            <handler>
-                <!--- Handler specific configurations--->
-            </handler>
+            <!--- Handler specific configurations--->
         </persistence>
     </server>
     <client>
