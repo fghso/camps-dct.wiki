@@ -1,4 +1,4 @@
-All server and client configurations are made in a XML configuration file. Logging and verbose options are also available through the command line and override the global settings specified in the configuration file. Type `python .\server.py -h` or `python .\client.py -h` to see more information about command line options.
+All server and client configurations are made in a XML configuration file. Logging and verbose options are also available through the command line and override any settings in the configuration file. Type `python .\server.py -h` or `python .\client.py -h` to see more information about command line options.
 
 ###General
 
@@ -81,7 +81,7 @@ General options explanations follows:
         * `address`: server's machine hostname.
         * `port`: port where server will be listening for new connections.
     * `feedback`: enable/disable saving of new resources sent to server. When clients send new resources to server and feedback is enabled, these resources are saved in the same location where the original resources are stored and then become part of the list of resources to be crawled. So, this could be used to do a snowball crawling, for example.
-    * `echo`: global output configuration. Echo configurations placed here override any echo configurations in other sections of the configuration file. This can only be overriden by command line options.
+    * `echo`: default output configuration. The values defined here specifies the default echo behaviour for all subsequent configuration sections. Local settings override the default values.
         * `verbose`: enable/disable information messages on screen.
         * `logging`: enable/disable logging on file.
         * `loggingpath`: define the path of logging file.
