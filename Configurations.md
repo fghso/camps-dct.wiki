@@ -17,7 +17,7 @@ The example bellow shows a complete configuration file, with all available optio
             <!--- The echo section itself is optional --->
             <verbose>Boolean - Optional (Default: False)</verbose>
             <logging>Boolean - Optional (Default: True)</logging>
-            <loggingpath>String - Optional (Default: ".")</loggingpath>
+            <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
         </echo>
     </global>
     <server>
@@ -26,9 +26,9 @@ The example bellow shows a complete configuration file, with all available optio
             <class>String - Required</class>
             <echo>
                 <!--- The echo section itself is optional --->
-                <verbose>Boolean - Optional (Default: False)</verbose>
-                <logging>Boolean - Optional (Default: True)</logging>
-                <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
+                <verbose>Boolean - Optional (Default: specified in the global section)</verbose>
+                <logging>Boolean - Optional (Default: specified in the global section)</logging>
+                <loggingpath>String - Optional (Default:  specified in the global section)</loggingpath>
             </echo>
             <!--- Other handler specific configurations--->
         </persistence>
@@ -40,18 +40,18 @@ The example bellow shows a complete configuration file, with all available optio
                 <parallel>Boolean - Optional (Default: False)</parallel>
                 <echo>
                     <!--- The echo section itself is optional --->
-                    <verbose>Boolean - Optional (Default: False)</verbose>
-                    <logging>Boolean - Optional (Default: True)</logging>
-                    <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
+                    <verbose>Boolean - Optional (Default: specified in the global section)</verbose>
+                    <logging>Boolean - Optional (Default: specified in the global section)</logging>
+                    <loggingpath>String - Optional (Default: specified in the global section)</loggingpath>
                 </echo>
                 <!--- Other filter specific configurations --->
             </filter>
         </filtering>
         <echo>
             <!--- The echo section itself is optional --->
-            <verbose>Boolean - Optional (Default: False)</verbose>
-            <logging>Boolean - Optional (Default: True)</logging>
-            <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
+            <verbose>Boolean - Optional (Default: specified in the global section)</verbose>
+            <logging>Boolean - Optional (Default: specified in the global section)</logging>
+            <loggingpath>String - Optional (Default: specified in the global section)</loggingpath>
         </echo>
     </server>
     <client>
@@ -59,16 +59,16 @@ The example bellow shows a complete configuration file, with all available optio
             <class>String - Required</class>
             <echo>
                 <!--- The echo section itself is optional --->
-                <verbose>Boolean - Optional (Default: False)</verbose>
-                <logging>Boolean - Optional (Default: True)</logging>
-                <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
+                <verbose>Boolean - Optional (Default: specified in the global section)</verbose>
+                <logging>Boolean - Optional (Default: specified in the global section)</logging>
+                <loggingpath>String - Optional (Default: specified in the global section)</loggingpath>
             </echo>
         </crawler>
         <echo>
             <!--- The echo section itself is optional --->
-            <verbose>Boolean - Optional (Default: False)</verbose>
-            <logging>Boolean - Optional (Default: True)</logging>
-            <loggingpath>String - Optional (Default: ".", i.e., current directory)</loggingpath>
+            <verbose>Boolean - Optional (Default: specified in the global section)</verbose>
+            <logging>Boolean - Optional (Default: specified in the global section)</logging>
+            <loggingpath>String - Optional (Default: specified in the global section)</loggingpath>
         </echo>
     </client>
 </config>
