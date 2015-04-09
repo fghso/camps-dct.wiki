@@ -15,9 +15,9 @@ The example bellow shows a complete configuration file, with all available optio
         <feedback>Boolean - Optional (Default: False)</feedback>
         <echo>
             <!--- The echo section itself is optional --->
-            <verbose>Boolean - Optional (Default: None)</verbose>
-            <logging>Boolean - Optional (Default: None)</logging>
-            <loggingpath>String - Optional (Default: None)</loggingpath>
+            <verbose>Boolean - Optional (Default: False)</verbose>
+            <logging>Boolean - Optional (Default: True)</logging>
+            <loggingpath>String - Optional (Default: ".")</loggingpath>
         </echo>
     </global>
     <server>
