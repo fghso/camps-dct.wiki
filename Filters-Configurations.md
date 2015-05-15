@@ -9,7 +9,7 @@ The filter uses a persistence handler to actually store the resources, so [all h
     <parallel>Boolean - Optional (Default: False)</parallel>
     <persistence>
         <class>String - Required</class>
-        <!--- Other handler specific configurations--->
+        <!--- Other handler specific configurations --->
     </persistence>
 </filter>
 ```
