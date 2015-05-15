@@ -30,7 +30,7 @@ The example bellow shows a complete configuration file, with all available optio
                 <logging>Boolean - Optional (Default: specified in the global section)</logging>
                 <loggingpath>String - Optional (Default:  specified in the global section)</loggingpath>
             </echo>
-            <!--- Other handler specific configurations--->
+            <!--- Other handler specific configurations --->
         </persistence>
         <filtering>
             <!--- The filtering section itself is optional --->
