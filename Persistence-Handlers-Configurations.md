@@ -66,24 +66,26 @@ As shown bellow, the configuration options of `RolloverFilePersistenceHandler` a
 
 ```sql
 CREATE TABLE `resources` (
-  `resources_pk` int(10) unsigned NOT NULL AUTO_INCREMENT,
-  `resource_id` int(10) NOT NULL,
-  `status` tinyint(5) NOT NULL DEFAULT '0',
+  `resources_pk` int unsigned NOT NULL AUTO_INCREMENT,
+  `resource_id` int NOT NULL,
+  `status` tinyint NOT NULL DEFAULT '0',
   PRIMARY KEY (`resources_pk`)
 );
 ```
 
 The status column must have a numeric type. If `feedback` is enabled and new resources should be inserted in the table, then the primary key column must also have `AUTO_INCREMENT` set. The resource ID column has a numeric type in the example above, albeit this is not necessary.
 
-The configuration options for the handler are shown bellow, follwed by their explanations:
+The configuration options for the handler are shown bellow, followed by their explanations:
 
 ```xml
 <persistence>
     <class>MySQLPersistenceHandler</class>
-    <user>String - Required</user>
-    <password>String - Required</password>
-    <host>String - Required</host>
-    <database>String - Required</database>
+    <connargs>   
+        <user>String - Required</user>
+        <password>String - Required</password>
+        <database>String - Required</database>
+        <!--- Other MySQL Connector/Python specific configurations --->
+    </connargs>
     <table>String - Required</table>
     <primarykeycolumn>String - Required</primarykeycolumn>
     <resourceidcolumn>String - Required</resourceidcolumn>
@@ -92,10 +94,7 @@ The configuration options for the handler are shown bellow, follwed by their exp
 </persistence>
 ```
 
-* `user`: username to access MySQL server.
-* `password`: password for the specified user.
-* `host`: address of the MySQL server.
-* `database`: name of the database.
+* `connargs`: connection arguments to access the dabatase. See [MySQL Connector/Python documentation](http://dev.mysql.com/doc/connector-python/en/connector-python-connectargs.html) for a list of all available options.
 * `table`: name of the table.
 * `primarykeycolumn`: name of the primary key column.
 * `resourceidcolumn`: name of the column that holds resources IDs.
