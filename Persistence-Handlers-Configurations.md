@@ -90,6 +90,7 @@ The configuration options for the handler are shown bellow, followed by their ex
     <primarykeycolumn>String - Required</primarykeycolumn>
     <resourceidcolumn>String - Required</resourceidcolumn>
     <statuscolumn>String - Required</statuscolumn>
+    <selectcachesize>Integer - Required</selectcachesize>
     <onduplicateupdate>Boolean - Optional (Default: False)</onduplicateupdate>
 </persistence>
 ```
@@ -99,4 +100,5 @@ The configuration options for the handler are shown bellow, followed by their ex
 * `primarykeycolumn`: name of the primary key column.
 * `resourceidcolumn`: name of the column that holds resources IDs.
 * `statuscolumn`: name of the column that holds resources status.
+* `selectcachesize`: number of resources primary keys to put in cache. To prevent lock contention on MySQL and improve the performance of the collection process, the handler maintains a queue containing resources primary keys fetched from the database. The size of the queue is determined by this configuration option. The lower the number, the higher the frequency of cache fetch operations, because the queue becomes empty more quickly.
 * `onduplicateupdate`: if `True`, when a new resource is inserted with the same ID of an existent resource, update the information associated with the old resource to that of the new resource, instead of raise an error. The status value is not updated. 
