@@ -73,7 +73,7 @@ CREATE TABLE `resources` (
 );
 ```
 
-The status column must have a numeric type. If `feedback` is enabled and new resources should be inserted in the table, then the primary key column must also have `AUTO_INCREMENT` set. The resource ID column has a numeric type in the example above, albeit this is not necessary.
+The status column must be numeric, while the resource ID and primary key columns can be of other types. It is not necessary to set the primary key column as `AUTO_INCREMENT`, but all the three columns must be `NOT NULL`. 
 
 The configuration options for the handler are shown bellow, followed by their explanations:
 
@@ -100,5 +100,5 @@ The configuration options for the handler are shown bellow, followed by their ex
 * `primarykeycolumn`: name of the primary key column.
 * `resourceidcolumn`: name of the column that holds resources IDs.
 * `statuscolumn`: name of the column that holds resources status.
-* `selectcachesize`: number of resources primary keys to put in cache. To prevent lock contention on MySQL and improve the performance of the collection process, the handler maintains a queue containing resources primary keys fetched from the database. The size of the queue is determined by this configuration option. The lower the number, the higher the frequency of cache fetch operations, because the queue becomes empty more quickly.
+* `selectcachesize`: number of resources primary keys to put in cache. To prevent lock contention on MySQL and improve the performance of the collection process, the handler maintains a queue containing resources primary keys fetched from the database. The size of the queue is determined by this configuration option. The lower the number, the higher the frequency of cache fetch operations, because the queue becomes empty more quickly. If `selectcachesize` is less than or equal to zero, the cache size is infinite, which means that all resources primary keys are fetched from the database and put in the queue at once.
 * `onduplicateupdate`: if `True`, when a new resource is inserted with the same ID of an existent resource, update the information associated with the old resource to that of the new resource, instead of raise an error. The status value is not updated. 
